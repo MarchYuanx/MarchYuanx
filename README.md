@@ -18,7 +18,7 @@ Building practical tools and experimental agents.
 
 ### 🔭 Tech stack
 
-![Tech stack](https://skillicons.dev/icons?i=javascript,typescript,react,vue,vite,webpack,nodejs)
+![Tech stack](https://skillicons.dev/icons?i=javascript,typescript,react,vue,nodejs,flutter)
 
 ### 🤖 AI Toolkit
 
